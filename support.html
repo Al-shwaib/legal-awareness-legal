@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-lang="ar">مركز الدعم والتواصل — منصة الوعي القانوني</title>
+  <title data-lang="en">Support Center & Contact — Legal Awareness Platform</title>
+  <meta name="description" content="مركز الدعم الفني والتواصل لمنصة الوعي القانوني — قنوات التواصل والأسئلة الشائعة والمساعدة. Support Center & Help.">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <style>
+    .support-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+    .contact-card {
+      background: var(--slate-100);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .contact-card h3 {
+      margin: 0;
+      color: var(--navy-dark);
+      font-size: 1.15rem;
+    }
+    .faq-item {
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      margin-bottom: 1rem;
+      overflow: hidden;
+      background: #ffffff;
+    }
+    .faq-question {
+      padding: 1rem 1.25rem;
+      background: #ffffff;
+      font-weight: 700;
+      color: var(--navy-dark);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.15s ease;
+    }
+    .faq-question:hover {
+      background: var(--slate-100);
+    }
+    .faq-answer {
+      padding: 1rem 1.25rem;
+      border-top: 1px solid var(--slate-200);
+      color: var(--slate-600);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+    @media (max-width: 768px) {
+      .support-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+  <script src="assets/lang-switch.js"></script>
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-link">
+        <img src="assets/logo.svg" alt="Logo" width="40" height="40" class="brand-logo" style="background:none; box-shadow:none;">
+        <div class="brand-info">
+          <span class="brand-title lang-ar">منصة الوعي القانوني</span>
+          <span class="brand-title lang-en">Legal Awareness Platform</span>
+          <span class="brand-tagline lang-ar">البوابة الرسمية للوثائق والسياسات</span>
+          <span class="brand-tagline lang-en">Official Policies & Support Portal</span>
+        </div>
+      </a>
+
+      <!-- Navigation Arabic -->
+      <nav aria-label="التنقل الرئيسي" class="lang-ar">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+          <li><a href="privacy.html" class="nav-link">سياسة الخصوصية</a></li>
+          <li><a href="terms.html" class="nav-link">شروط الاستخدام</a></li>
+          <li><a href="delete-account.html" class="nav-link highlight">حذف الحساب</a></li>
+          <li><a href="support.html" class="nav-link active">الدعم والتواصل</a></li>
+        </ul>
+      </nav>
+
+      <!-- Navigation English -->
+      <nav aria-label="Main Navigation" class="lang-en">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="privacy.html" class="nav-link">Privacy Policy</a></li>
+          <li><a href="terms.html" class="nav-link">Terms of Use</a></li>
+          <li><a href="delete-account.html" class="nav-link highlight">Delete Account</a></li>
+          <li><a href="support.html" class="nav-link active">Support & Help</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content (Arabic) -->
+  <main class="main-wrapper lang-ar">
+    <article class="content-card">
+      <h1 class="doc-title">مركز الدعم والتواصل والمساعدة</h1>
+      
+      <div class="doc-meta">
+        <span><strong>المطوّر والناشر:</strong> عمرو النبهاني</span>
+        <span><strong>فريق الدعم:</strong> إدارة منصة الوعي القانوني</span>
+        <span><strong>زمن الاستجابة:</strong> خلال 24–48 ساعة لرسائل الدعم العام</span>
+        <span><strong>البلاغات العاجلة:</strong> معالجة خلال 72 ساعة كحد أقصى</span>
+      </div>
+
+      <p>يسعدنا تقديم يد العون والإجابة على كافة استفساراتكم المتعلقة بتطبيق «منصة الوعي القانوني»، خدماته التعليمية، حسابك، وخصوصيتك.</p>
+
+      <!-- Contact Channels -->
+      <h2>قنوات التواصل الرسمية</h2>
+      <div class="support-grid">
+        <div class="contact-card">
+          <h3>البريد الإلكتروني المباشر</h3>
+          <p>لأي استفسارات تقنية، أو تقديم طلبات متعلقة ببياناتك، أو الاستفسار عن الشراكات التطوعية:</p>
+          <a href="mailto:amralnbhany0@gmail.com" class="btn btn-primary" style="align-self: flex-start;">
+            <span>amralnbhany0@gmail.com</span>
+          </a>
+          <span style="font-size: 0.8rem; color: var(--slate-400);">متاح على مدار الساعة للمراسلة.</span>
+        </div>
+
+        <div class="contact-card">
+          <h3>إدارة الحساب والبيانات</h3>
+          <p>إذا كنت ترغب في حذف حسابك أو مسح بياناتك نهائياً دون الحاجة لمراسلتنا عبر البريد:</p>
+          <a href="delete-account.html" class="btn btn-secondary" style="align-self: flex-start;">
+            <span>فتح نموذج حذف الحساب</span>
+          </a>
+          <span style="font-size: 0.8rem; color: var(--slate-400);">يتم التنفيذ الآلي والآمن خلال 7 أيام عمل.</span>
+        </div>
+      </div>
+
+      <!-- FAQ Section -->
+      <h2>الأسئلة الشائعة (FAQ)</h2>
+
+      <div class="faq-item">
+        <div class="faq-question">1. ما هي طبيعة الخدمات التي يقدمها تطبيق «منصة الوعي القانوني»؟</div>
+        <div class="faq-answer">
+          المنصة عبارة عن مشروع تعليمي وتوعوي غير ربحي، يتيح مكتبة رقمية تضم أهم القوانين والمراجع اليمنية، ودورات تدريبية مصورة، ودليل للمحامين المعتمدين، بالإضافة إلى نافذة لربط طالبي العون القضائي بالمحامين المتطوعين. المنصة لا تقدم استشارات رسمية ملزمة ولا تتقاضى أي أتعاب.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">2. كيف يتم التحقق من المحامين المسجلين في الدليل؟</div>
+        <div class="faq-answer">
+          يشترط تسجيل المحامي إدخال رقم الترخيص النقابي وسنوات الخبرة وبيانات الاتصال. تخضع الحسابات للمراجعة الدورية، وتتيح المنصة للجمهور الإبلاغ عن أي محامٍ يُشتبه بتقديمه بيانات ترخيص غير صحيحة ليتم إيقافه والتحقق منه فوراً.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">3. كيف يعمل نظام "العون القضائي"؟</div>
+        <div class="faq-answer">
+          يقوم المستفيد بإنشاء طلب عون وتحديد المحافظة وتصنيف القضية وإرفاق المستندات الضرورية. يظهر الطلب للمحامين المعتمدين في منطقته، ويحق للمحامي قبول الطلب للتواصل مع صاحب القضية وتقديم المساعدة القانونية وفق رغبتهما المشتركة.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">4. كيف يمكنني الإبلاغ عن محتوى مسيء أو محامٍ منتحل أو طلب احتيالي؟</div>
+        <div class="faq-answer">
+          يوفر التطبيق زراً صريحاً للإبلاغ (🚩) في أعلى شاشة كل محامٍ وفي تفاصيل كل طلب عون. تلتزم إدارة المنصة بمراجعة كافة البلاغات بواسطة مراجعين بشريين خلال <strong>72 ساعة عمل</strong>، مع ضمان سرية هوية المبلّغ بالكامل.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">5. هل يمكنني استخدام التطبيق وقراءة الكتب دون اتصال بالإنترنت؟</div>
+        <div class="faq-answer">
+          نعم! يمكنك تحميل أي كتاب من المكتبة القانونية، وسيُحفظ مشفراً داخل جهازك لتتمكن من قراءته والتنقل بين صفحاته حتى مع انقطاع الإنترنت.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">6. كيف أقوم بحذف حسابي وبياناتي؟</div>
+        <div class="faq-answer">
+          يمكنك الحذف فوراً من داخل التطبيق عبر: <code>الإعدادات ← إدارة الحساب ← حذف حسابي</code>، أو عبر صفحة الويب المخصصة: <a href="delete-account.html">صفحة طلب حذف الحساب</a> وسنتكفل بمسح الحساب وكافة بياناته الشخصية.
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- Main Content (English) -->
+  <main class="main-wrapper lang-en">
+    <article class="content-card">
+      <h1 class="doc-title">Support Center & Frequently Asked Questions</h1>
+      
+      <div class="doc-meta">
+        <span><strong>Developer & Publisher:</strong> Amr Al-Nabhani</span>
+        <span><strong>Support Team:</strong> Legal Awareness Governance Team</span>
+        <span><strong>Response Time:</strong> Within 24–48 hours for general inquiries</span>
+        <span><strong>Urgent Reports:</strong> Processed within 72 hours maximum</span>
+      </div>
+
+      <p>We are delighted to assist you with any questions regarding the "Legal Awareness Platform" mobile app, educational materials, account security, and privacy.</p>
+
+      <!-- Contact Channels -->
+      <h2>Official Communication Channels</h2>
+      <div class="support-grid">
+        <div class="contact-card">
+          <h3>Direct Email Support</h3>
+          <p>For technical inquiries, bug reports, data privacy requests, or pro bono partnerships:</p>
+          <a href="mailto:amralnbhany0@gmail.com" class="btn btn-primary" style="align-self: flex-start;">
+            <span>amralnbhany0@gmail.com</span>
+          </a>
+          <span style="font-size: 0.8rem; color: var(--slate-400);">Monitored round the clock.</span>
+        </div>
+
+        <div class="contact-card">
+          <h3>Account & Data Management</h3>
+          <p>If you wish to permanently purge your account and records without sending an email:</p>
+          <a href="delete-account.html" class="btn btn-secondary" style="align-self: flex-start;">
+            <span>Open Account Deletion Form</span>
+          </a>
+          <span style="font-size: 0.8rem; color: var(--slate-400);">Processed securely within 7 business days.</span>
+        </div>
+      </div>
+
+      <!-- FAQ Section -->
+      <h2>Frequently Asked Questions (FAQ)</h2>
+
+      <div class="faq-item">
+        <div class="faq-question">1. What is the core mission of the Legal Awareness Platform?</div>
+        <div class="faq-answer">
+          The platform is an educational and civic awareness project providing an indexed digital library of Yemeni statutes, video training modules, a verified attorney directory, and a channel connecting underprivileged citizens with pro bono legal counsel. It does not provide formal legal advice and charges zero fees.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">2. How are attorneys verified in the directory?</div>
+        <div class="faq-answer">
+          Attorney registration mandates the provision of an official Bar license number, experience credentials, and contact records. Profiles undergo periodic review, and users can flag any inaccurate credentials for immediate administrative suspension and verification.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">3. How does the Legal Aid system function?</div>
+        <div class="faq-answer">
+          An applicant submits a legal aid inquiry with their governorate, category, and relevant documents. Licensed attorneys in that region can accept the request to connect directly with the applicant and provide legal guidance.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">4. How can I report abusive content, impersonation, or fraudulent requests?</div>
+        <div class="faq-answer">
+          The app features an in-app flag icon (🚩) on all lawyer profiles and case request screens. Our team commits to reviewing all submissions with human moderation within <strong>72 business hours</strong>, maintaining strict whistleblower confidentiality.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">5. Can I read books and use the app without an active internet connection?</div>
+        <div class="faq-answer">
+          Yes! You can download any publication from the legal library to your device. It is stored securely encrypted and accessible anytime, even when completely offline.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">6. How can I permanently delete my account and data?</div>
+        <div class="faq-answer">
+          You can delete your account instantly in-app via: <code>Settings → Account Management → Delete Account</code>, or via our web portal: <a href="delete-account.html">Account Deletion Request Page</a>.
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <strong class="lang-ar">منصة الوعي القانوني</strong>
+          <strong class="lang-en">Legal Awareness Platform</strong>
+          <p class="lang-ar">تطبيق تعليمي وتوعوي يهدف إلى تيسير ونشر الثقافة القانونية وربط المستفيدين بالعون القضائي.</p>
+          <p class="lang-en">An educational and awareness mobile application promoting legal literacy and facilitating pro bono legal aid.</p>
+        </div>
+        <div class="footer-links-group lang-ar">
+          <strong>الروابط القانونية</strong>
+          <a href="privacy.html">سياسة الخصوصية</a>
+          <a href="terms.html">شروط الاستخدام</a>
+          <a href="delete-account.html">طلب حذف الحساب والبيانات</a>
+        </div>
+        <div class="footer-links-group lang-en">
+          <strong>Legal Documents</strong>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+          <a href="delete-account.html">Account & Data Deletion</a>
+        </div>
+        <div class="footer-links-group lang-ar">
+          <strong>المساعدة والدعم</strong>
+          <a href="support.html">مركز الدعم والأسئلة الشائعة</a>
+          <a href="mailto:amralnbhany0@gmail.com">amralnbhany0@gmail.com</a>
+        </div>
+        <div class="footer-links-group lang-en">
+          <strong>Help & Support</strong>
+          <a href="support.html">Support Center & FAQ</a>
+          <a href="mailto:amralnbhany0@gmail.com">amralnbhany0@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="lang-ar">© 2026 منصة الوعي القانوني. جميع الحقوق محفوظة.</p>
+        <p class="lang-en">© 2026 Legal Awareness Platform. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Language Switcher Pill -->
+  <div class="floating-lang-switcher" aria-label="Language Switcher">
+    <button type="button" class="floating-lang-btn" onclick="toggleLanguage()">
+      <span class="globe-icon">🌐</span> <span>English</span>
+    </button>
+  </div>
+
+</body>
+</html>
