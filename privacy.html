@@ -55,14 +55,14 @@
       <h1 class="doc-title">سياسة الخصوصية — منصة الوعي القانوني</h1>
       
       <div class="doc-meta">
-        <span><strong>رقم الإصدار:</strong> 1.0</span>
-        <span><strong>تاريخ آخر تحديث:</strong> 6 سبتمبر 2026</span>
+        <span><strong>رقم الإصدار:</strong> 2.0</span>
+        <span><strong>تاريخ آخر تحديث:</strong> 5 ديسمبر 2026</span>
         <span><strong>يسري على:</strong> تطبيق «منصة الوعي القانوني» لأندرويد والخدمات المرتبطة</span>
       </div>
 
       <section id="who-we-are">
         <h2>1. من نحن وكيف تتواصل معنا</h2>
-        <p>«منصة الوعي القانوني» تطبيق يهدف إلى نشر الوعي القانوني وتيسير الوصول إلى العون القضائي، عبر مكتبة قانونية ودورات تعليمية ودليل محامين ونظام لطلبات العون القضائي.</p>
+        <p>«منصة الوعي القانوني» تطبيق قانوني وتوعوي متكامل يهدف إلى نشر الوعي القانوني وتيسير الوصول إلى العون القضائي، عبر نصوص القوانين اليمنية أوفلاين، ومكتبة رقمية مشفرة، ودورات تعليمية، والمستشار القانوني الذكي، ودليل المحاكم والاختصاص المكاني والسوابق القضائية، والحاسبات القانونية، وأداة كشف أصالة الصور، وبنك الأسئلة، والنوافذ القضائية، ودليل المحامين، ومساحة إدارة مكتب المحامي.</p>
         
         <div class="table-responsive">
           <table>
@@ -75,7 +75,7 @@
             <tbody>
               <tr>
                 <td><strong>المطوّر والناشر على Google Play (Developer & Publisher)</strong></td>
-                <td> منصة الوعي القانوني - </td>
+                <td>عمرو النبهاني (Amr Al-Nabhani)</td>
               </tr>
               <tr>
                 <td><strong>صاحب الحساب والممثل القانوني (Account Owner & Legal Representative)</strong></td>
@@ -112,7 +112,7 @@
             <tbody>
               <tr>
                 <td>هل يلزم حساب لاستخدام التطبيق؟</td>
-                <td>نعم لبعض الميزات التفاعلية (الدورات، تتبع طلب العون القضائي، البلاغات ...).</td>
+                <td>نعم للميزات التفاعلية (المستشار الذكي، كشف الصور، الدورات، طلبات العون، إدارة مكتب المحامي، الاشتراكات، والبلاغات).</td>
               </tr>
               <tr>
                 <td>هل نبيع بياناتك؟</td>
@@ -124,7 +124,7 @@
               </tr>
               <tr>
                 <td>هل نجمع موقعك الدقيق؟</td>
-                <td><strong>لا.</strong> نجمع المحافظة فقط إن أدخلتها أنت اختياريّاً لمطابقتك مع المحامين.</td>
+                <td><strong>لا.</strong> لا نجمع موقع GPS لجهازك؛ المحافظة في ملفك اختيارية، كما نجرّد أي إحداثيات من سجل فحص الصور المحفوظ.</td>
               </tr>
               <tr>
                 <td>هل يمكنك حذف حسابك؟</td>
@@ -132,7 +132,7 @@
               </tr>
               <tr>
                 <td>هل توجد مدفوعات داخل التطبيق؟</td>
-                <td><strong>لا توجد أي مدفوعات إلكترونية أو شراء داخل التطبيق.</strong></td>
+                <td><strong>لا توجد أي مدفوعات إلكترونية أو شراء داخل التطبيق.</strong> التفعيل يتم عبر تجربة مجانية لمرة واحدة أو أكواد تفعيل مسبقة الإصدار.</td>
               </tr>
             </tbody>
           </table>
@@ -169,9 +169,9 @@
                 <td>حماية الحساب — <strong>لا نراها ولا نخزّنها</strong>؛ تُدار مُعمَّاة (Hashed) بنظام المصادقة.</td>
               </tr>
               <tr>
-                <td><strong>رقم الهاتف</strong></td>
-                <td>اختياري عموماً، ويُطلب في العون القضائي</td>
-                <td>ليتمكّن المحامي المختص من التواصل معك لمتابعة القضية.</td>
+                <td><strong>رقم الهاتف وتوثيق OTP</strong></td>
+                <td>إلزامي أو اختياري حسب مسار التسجيل والعون القضائي</td>
+                <td>توثيق الحساب برمز تحقق عبر WhatsApp (<code>auth_phone</code> منفصل عن رقم التواصل العام <code>phone</code>)، استعادة كلمة المرور، تواصل المحامي في العون القضائي، ودعوة أعضاء مكتب المحامي.</td>
               </tr>
               <tr>
                 <td><strong>الصورة الرمزية</strong></td>
@@ -194,6 +194,31 @@
                 <td>وصف القضية، التصنيف، المرفقات — لإيصال الطلب إلى محامٍ مختصّ.</td>
               </tr>
               <tr>
+                <td><strong>استفسارات المستشار القانوني الذكي</strong></td>
+                <td>عند استخدام المستشار الذكي</td>
+                <td>النصوص والأسئلة التي تُدخلها لاسترجاع المواد النظامية المرتبطة (RAG) وتوليد إجابة توعوية مدعومة بالمصادر.</td>
+              </tr>
+              <tr>
+                <td><strong>الصور المقدَّمة لفحص الأصالة</strong></td>
+                <td>اختياري عند استخدام أداة كشف الصور</td>
+                <td>صورة بصيغة JPEG/PNG/WebP تُفحص بياناتها (EXIF) محلياً؛ وعند اختيار الفحص السحابي تُرسل نسخة مضغوطة (بحد أقصى 5 ميجابايت) لفحص مؤشرات التوليد بالذكاء الاصطناعي والتزييف البصري دون حفظ الصورة على خوادمنا.</td>
+              </tr>
+              <tr>
+                <td><strong>بيانات إدارة مكتب المحامي</strong></td>
+                <td>للمحامين المشتركين عند استخدام المكتب</td>
+                <td>ملفات القضايا، أسماء الخصوم/الموكلين، تواريخ الجلسات، الملاحظات، وأدوار فريق المكتب — تُحفظ معزولة ضمن صلاحيات المكتب ومشفرة محلياً للعمل أوفلاين والمزامنة.</td>
+              </tr>
+              <tr>
+                <td><strong>بنك الأسئلة ومشاركة النتائج</strong></td>
+                <td>اختياري عند إجراء الاختبارات</td>
+                <td>إجاباتك ومحاولات الاختبار ودرجاتك، وإنشاء رابط مشاركة عام لنتيجتك فقط عند اختيارك صراحةً مشاركة النتيجة.</td>
+              </tr>
+              <tr>
+                <td><strong>أكواد التفعيل وطلب التجربة المجانية</strong></td>
+                <td>عند تفعيل باقة عضوية</td>
+                <td>إدخال كود التفعيل الصادر مسبقاً أو تفعيل التجربة المجانية لمرة واحدة لفتح مزايا الباقة المتقدمة.</td>
+              </tr>
+              <tr>
                 <td><strong>التقييمات والمراجعات</strong></td>
                 <td>اختياري</td>
                 <td>مساعدة المستفيدين الآخرين في اختيار المحامي المناسب.</td>
@@ -214,11 +239,11 @@
 
         <div class="alert alert-warning">
           <div>
-            <strong>تنبيه بشأن مرفقات القضايا:</strong> مرفقات طلب العون القضائي قد تحتوي مستندات حسّاسة (وثائق قضايا، هويات، أحكام). لا ترفع إلا ما تحتاجه القضية فعلاً. المحامي المُوجَّه إليه الطلب وحده سيرى هذه المرفقات.
+            <strong>تنبيه بشأن مرفقات القضايا والمستشار الذكي:</strong> مرفقات طلب العون القضائي وسجلات مكتب المحامي قد تحتوي مستندات حسّاسة؛ يُرجى رفع ما يلزم فقط. كما يُرجى عدم إدراج بيانات شديدة الحساسية (كأرقام الهويات أو الحسابات البنكية) داخل محادثات المستشار الذكي.
           </div>
         </div>
 
-        <h3>3.2 بيانات تُجمع تلقائياً</h3>
+        <h3>3.2 بيانات تُجمع أو تُعالج تلقائياً</h3>
         <div class="table-responsive">
           <table>
             <thead>
@@ -232,22 +257,37 @@
               <tr>
                 <td><strong>رمز الإشعارات (FCM Token)</strong></td>
                 <td>عند السماح بالإشعارات</td>
-                <td>تسليم الإشعارات لجهازك — وهو مُعرّف جهاز مؤقت لا يكشف هويتك الحقيقية.</td>
+                <td>تسليم تنبيهات التطبيق وتذكيرات جلسات مكتب المحامي إلى جهازك — وهو مُعرّف جهاز مؤقت لا يكشف هويتك.</td>
               </tr>
               <tr>
-                <td><strong>تقدّم التعلّم والشهادات</strong></td>
-                <td>أثناء استخدام الدورات</td>
-                <td>استكمال المشاهدة من حيث توقّفت وإصدار شهادات إتمام الدورات.</td>
+                <td><strong>سجل محادثات وحصص المستشار الذكي</strong></td>
+                <td>أثناء استخدام المستشار الذكي</td>
+                <td>حساب الحصة اليومية (<code>ai_usage</code>) وحفظ سجل جلساتك الخاصة على Cloudflare R2 (بحد أقصى آخر 100 رسالة لكل جلسة) للرجوع إليها لاحقاً.</td>
               </tr>
               <tr>
-                <td><strong>الكتب المحمَّلة والصفحة الحالية</strong></td>
-                <td>أثناء استخدام المكتبة</td>
-                <td>استئناف القراءة والعمل دون اتصال — <strong>تُخزَّن على جهازك فقط</strong>.</td>
+                <td><strong>بصمات منع تكرار التجربة المجانية</strong></td>
+                <td>عند طلب التجربة المجانية</td>
+                <td>توليد بصمات تشفير أحادية الاتجاه (SHA-256) للبريد والهاتف ومعرّف الجهاز داخل جدول <code>trial_claims</code> لضمان تجربة مجانية واحدة ومنع التحايل عبر حسابات متعددة.</td>
               </tr>
               <tr>
-                <td><strong>آخر عمليات البحث في المكتبة</strong></td>
-                <td>أثناء البحث</td>
-                <td>تسهيل تكرار البحث والوصول السريع — <strong>تُخزَّن على جهازك فقط</strong>.</td>
+                <td><strong>تقدّم التعلّم والشهادات وبنك الأسئلة</strong></td>
+                <td>أثناء استخدام الدورات وبنك الأسئلة</td>
+                <td>استكمال المشاهدة، حساب الدرجات، وإصدار الشهادات الرقمية.</td>
+              </tr>
+              <tr>
+                <td><strong>الكتب والقوانين والمحاكم والسوابق المحلية</strong></td>
+                <td>أثناء التصفح والتحميل</td>
+                <td>تمكين التصفح أوفلاين (الكتب المشفرة، نصوص القوانين، دليل المحاكم، السوابق القضائية) وسجل البحث — <strong>تُخزَّن على جهازك فقط</strong>.</td>
+              </tr>
+              <tr>
+                <td><strong>سجل تقارير فحص الصور (حتى 10 تقارير)</strong></td>
+                <td>بعد فحص صورة</td>
+                <td>عرض آخر 10 نتائج تقنية على جهازك فقط بعد <strong>حذف أي وسوم EXIF خام أو إحداثيات GPS</strong>.</td>
+              </tr>
+              <tr>
+                <td><strong>بيانات قفل التطبيق (PIN / البصمة)</strong></td>
+                <td>عند تفعيل قفل التطبيق</td>
+                <td>حفظ تجزئة رمز PIN مملّحة (Salted SHA-256) في التخزين الآمن بالهاتف، والتحقق عبر نظام البصمة/الوجه بالنظام (<code>local_auth</code>) دون مغادرة البيانات لجهازك.</td>
               </tr>
               <tr>
                 <td><strong>سجلّ العمليات الإدارية (Audit Log)</strong></td>
@@ -260,15 +300,15 @@
 
         <p><strong>تقارير الأعطال وبيانات الأداء:</strong> عند حدوث خلل في التطبيق، يُرسَل تقرير فنّي تلقائي إلى مزوّد تقارير الأعطال (<strong>Sentry</strong>) يتضمّن: رسالة الخطأ، أثر المكدّس التقني (Stack Trace)، إصدار التطبيق، ونوع البيئة. خيار إرسال البيانات الشخصية الافتراضية <strong>مُعطَّل تماماً</strong> (<code>sendDefaultPii = false</code>)، ولا نرسل عنوان IP أو بريدك أو هويتك مع تقرير العطل.</p>
 
-        <h3>3.3 ما لا نجمعه إطلاقاً</h3>
+        <h3>3.3 ما لا نجمعه إطلاقاً وأذونات النظام</h3>
         <ul>
-          <li><strong>الموقع الجغرافي الدقيق (GPS):</strong> لا يطلب التطبيق أي إذن لتحديد الموقع الجغرافي الدقيق.</li>
+          <li><strong>الموقع الجغرافي الدقيق (GPS):</strong> لا يطلب التطبيق أي إذن لتحديد الموقع الجغرافي الدقيق لجهازك (<code>ACCESS_FINE_LOCATION</code>)، كما يحذف أي إحداثيات GPS من سجل تقارير فحص الصور المحفوظة محلياً.</li>
           <li><strong>جهات الاتصال، الرسائل النصية، سجل المكالمات:</strong> لا يطلب التطبيق ولا يملك أذونات للوصول إليها.</li>
-          <li><strong>الكاميرا أو الميكروفون بالخفاء:</strong> لا توجد أذونات للميكروفون أو تسجيل الصوت.</li>
-          <li><strong>بيانات الدفع أو البطاقات البنكية:</strong> لا يشتمل التطبيق على أي بوابات دفع إلكتروني أو معالجة بطاقات ائتمانية. كافة الترتيبات المتعلقة بالالتحاق بالدورات التدريبية المتقدمة أو طلب المطبوعات تتم عبر قنوات تواصل رسمية معتمدة (مثل WhatsApp)، ولا يقوم التطبيق بطلب أو تسجيل أو تخزين أي بيانات دفع أو حسابات بنكية على خوادمه إطلاقاً.</li>
-          <li><strong>مُعرّفات إعلانية أو تتبّع عبر تطبيقات أخرى:</strong> نحن منصة غير ربحية توعوية لا تتبع سلوكك الإعلاني.</li>
+          <li><strong>الكاميرا أو الميكروفون بالخفاء:</strong> لا توجد أذونات للميكروفون أو تسجيل الصوت، ويقتصر اختيار الصور على ما تحدده أنت يدوياً لفحص الأصالة أو الملف الشخصي.</li>
+          <li><strong>بيانات الدفع أو البطاقات البنكية:</strong> لا يشتمل التطبيق على أي بوابات دفع إلكتروني أو عمليات شراء داخل التطبيق أو أسعار مالية أو معالجة بطاقات ائتمانية. التفعيل داخل التطبيق يقتصر على التجربة المجانية لمرة واحدة أو إدخال أكواد تفعيل مسبقة الإصدار.</li>
+          <li><strong>مُعرّفات إعلانية أو تتبّع عبر تطبيقات أخرى:</strong> لا توجد أي شبكات إعلانية أو أدوات تتبّع إعلاني في التطبيق.</li>
         </ul>
-        <p>الأذونات التي يطلبها التطبيق محصورة بـ <strong>الإشعارات (POST_NOTIFICATIONS)</strong> و<strong>الوصول للإنترنت (INTERNET)</strong> فقط.</p>
+        <p>الأذونات المصرح بها في ملف نظام أندرويد (<code>AndroidManifest.xml</code>) محصورة في: <strong>الإشعارات (<code>POST_NOTIFICATIONS</code>)</strong>، و<strong>الوصول للإنترنت (<code>INTERNET</code>)</strong>، و<strong>التحقق الحيوي المحلي لقفل التطبيق (<code>USE_BIOMETRIC</code>)</strong> (حيث تعالج البصمة/الوجه داخل عتاد النظام الآمن محلياً فقط).</p>
       </section>
 
       <section id="purposes">
@@ -284,9 +324,34 @@
             </thead>
             <tbody>
               <tr>
-                <td>إنشاء الحساب وتسجيل الدخول</td>
-                <td>البريد، كلمة المرور أو حساب Google</td>
-                <td>تنفيذ الخدمة المطلوبة</td>
+                <td>إنشاء الحساب، تسجيل الدخول، والتحقق بـ OTP</td>
+                <td>البريد، كلمة المرور، حساب Google، أو رقم الهاتف الموثق عبر WhatsApp/البريد</td>
+                <td>تنفيذ الخدمة وحماية الحساب</td>
+              </tr>
+              <tr>
+                <td>تشغيل المستشار القانوني الذكي (RAG)</td>
+                <td>نص السؤال، سياق الجلسة، والمواد القانونية المسترجعة</td>
+                <td>تنفيذ الخدمة التوعوية بناءً على طلبك</td>
+              </tr>
+              <tr>
+                <td>فحص أصالة الصور (سحابي اختياري)</td>
+                <td>صورة مضغوطة (حتى 5 ميجابايت) خالية من حفظ الخادم</td>
+                <td>تنفيذ الفحص الفني الاسترشادي بطلب منك</td>
+              </tr>
+              <tr>
+                <td>إدارة مكتب المحامي وتذكيرات الجلسات</td>
+                <td>بيانات القضايا، الجلسات، أعضاء الفريق، ورمز FCM</td>
+                <td>تقديم خدمة مساحة العمل المعزولة للمشتركين</td>
+              </tr>
+              <tr>
+                <td>تفعيل العضويات ومنع تكرار التجربة المجانية</td>
+                <td>أكواد التفعيل وبصمات SHA-256 غير القابلة للعكس</td>
+                <td>المصلحة المشروعة لمنع التحايل وإدارة الصلاحيات</td>
+              </tr>
+              <tr>
+                <td>بنك الأسئلة ومشاركة النتائج والروابط العميقة</td>
+                <td>إجابات الاختبار والروابط المُنشأة برغبة المستخدم</td>
+                <td>تنفيذ الخدمة التعليمية والمشاركة الاختيارية</td>
               </tr>
               <tr>
                 <td>ربط طلب العون بمحامٍ مختصّ</td>
@@ -328,8 +393,9 @@
         <h3>5.1 داخل المنصّة</h3>
         <ul>
           <li><strong>أنت:</strong> تملك حق الاطلاع على كامل بياناتك وتعديلها من ملفك الشخصي.</li>
+          <li><strong>أعضاء فريق مكتب المحامي:</strong> عند دعوتك زملاء للعمل ضمن مكتبك (أو قبولك دعوة)، تشارك سجلات قضايا وجلسات المكتب معهم وفق الأدوار المحددة وسياسات عزل البيانات (RLS).</li>
           <li><strong>المحامي المُوجَّه إليه طلبك:</strong> يرى اسمك ورقم هاتفك ووصف القضية ومرفقاتها لتقديم المشورة والعون المطلوب.</li>
-          <li><strong>بقية المستخدمين:</strong> يرون ما تنشره علناً فقط: تقييمك للمحامي، وبيانات ملفك المهني إن كنت محامياً مسجلاً في الدليل.</li>
+          <li><strong>بقية المستخدمين / روابط المشاركة:</strong> يرون ما تنشره علناً فقط: بيانات ملف المحامي في الدليل العام، تقييمات المحامين، أو نتيجة اختبار من بنك الأسئلة في حال أنشأت وشاركت رابطها العام اختيارياً.</li>
           <li><strong>المشرفون المختصون:</strong> يراجعون البلاغات وطلبات الحذف والنزاعات الإدارية مع تسجيل كل عملية في سجل تدقيق غير قابل للتلاعب.</li>
         </ul>
 
@@ -351,12 +417,32 @@
             <tbody>
               <tr>
                 <td><strong>Supabase</strong></td>
-                <td>بيانات الحساب وقاعدة البيانات والمصادقة</td>
-                <td>استضافة وتشغيل البنية التحتية والبيانات</td>
+                <td>بيانات الحساب وقاعدة البيانات والمصادقة ودوال Edge Functions</td>
+                <td>استضافة وتشغيل البنية التحتية وقواعد البيانات المعزولة</td>
+              </tr>
+              <tr>
+                <td><strong>Meta (WhatsApp Cloud API)</strong></td>
+                <td>رقم الهاتف الموثق ورمز التحقق المكوّن من 6 أرقام فقط</td>
+                <td>إرسال رموز التحقق واستعادة كلمة المرور عبر واتساب</td>
+              </tr>
+              <tr>
+                <td><strong>Resend</strong></td>
+                <td>عنوان البريد الإلكتروني ورمز التحقق عند اختيار الإرسال البريدي</td>
+                <td>إرسال رموز التحقق البريدية الآمنة</td>
+              </tr>
+              <tr>
+                <td><strong>مزوّدو نماذج الذكاء الاصطناعي (OpenAI / Google Gemini / DeepSeek / Anthropic / OpenRouter / Groq / Mistral / You.com — وفق البوابة النشطة)</strong></td>
+                <td>نص السؤال القانوني وسياق الجلسة والمواد النظامية المسترجعة</td>
+                <td>توليد إجابات المستشار القانوني الذكي التوعوية فقط</td>
+              </tr>
+              <tr>
+                <td><strong>Sightengine</strong></td>
+                <td>الصورة المضغوطة (بحد أقصى 5 ميجابايت) عند طلب الفحص السحابي اختيارياً</td>
+                <td>تحليل مؤشرات التزييف العميق والتوليد بالذكاء الاصطناعي فورياً دون حفظ دائم لدى خوادم المنصة</td>
               </tr>
               <tr>
                 <td><strong>Google (Firebase Cloud Messaging)</strong></td>
-                <td>رمز الجهاز ونص التنبيه فقط</td>
+                <td>رمز الجهاز ونص التنبيه أو تذكير جلسة المكتب</td>
                 <td>تسليم إشعارات الدفع الفورية لأجهزة أندرويد</td>
               </tr>
               <tr>
@@ -366,12 +452,12 @@
               </tr>
               <tr>
                 <td><strong>Cloudflare R2</strong></td>
-                <td>ملفات الكتب والمرفقات المرفوعة</td>
-                <td>تخزين وتوزيع الكائنات والملفات بسرعة وموثوقية</td>
+                <td>ملفات الكتب، مرفقات العون، وملفات جلسات المستشار الذكي الخاصة (<code>legal-private-ai-sessions</code>)</td>
+                <td>تخزين وتوزيع الكائنات والملفات بسرعة وأمان</td>
               </tr>
               <tr>
                 <td><strong>Sentry</strong></td>
-                <td>تقارير الأعطال الفنية والتشخيصات المجردة</td>
+                <td>تقارير الأعطال الفنية والتشخيصات المجردة (<code>sendDefaultPii = false</code>)</td>
                 <td>مراقبة استقرار التطبيق وحل الانهيارات</td>
               </tr>
             </tbody>
@@ -384,15 +470,15 @@
         <p>يحفظ التطبيق جزءاً من البيانات محلياً على جهازك لتوفير تجربة سريعة وقراءة أوفلاين:</p>
         <ul>
           <li><strong>الكتب المحمَّلة:</strong> تُخزَّن مشفّرة (مُعمّاة) داخل المساحة الخاصة بالتطبيق، وتُفك شفرتها أثناء العرض فقط داخل قارئ التطبيق الآمن.</li>
-          <li><strong>بيانات التصفح دون اتصال:</strong> فهرس الكتب والدورات والمنشورات المحفوظة محلياً في قاعدة بيانات Drift.</li>
-          <li><strong>حالة الموافقة وتفضيلات اللغة والمظهر:</strong> تُخزن في SharedPreferences لعدم تكرار السؤال.</li>
+          <li><strong>البيانات المرجعية ومكتب المحامي دون اتصال (Drift):</strong> نصوص القوانين، دليل المحاكم، السوابق القضائية، فهرس الكتب والدورات والمنشورات، وسجلات مكتب المحامي (مشفرة محلياً للمحامين المشتركين).</li>
+          <li><strong>مستندات قفل التطبيق وسجل الفحص:</strong> تجزئة رمز PIN المملّحة في <code>FlutterSecureStorage</code>، وتفضيلات القفل بالبصمة، وآخر 10 ملخصات فحص صور (منزوعة الإحداثيات)، وحالة الموافقة في <code>SharedPreferences</code>.</li>
         </ul>
 
         <div class="alert alert-important">
           <div>
             <strong>النسخ الاحتياطي معطّل قصداً لأمانك (<code>allowBackup = false</code>):</strong><br>
-            لا يُسمح بنقل بيانات التطبيق عبر النسخ الاحتياطي السحابي لجوجل أو عبر كابلات استخراج البيانات عند تبديل الهاتف. هذا التدبير يمنع استخراج جلساتك أو كتبك المحمية إلى أجهزة أخرى.<br>
-            <strong>الأثر عليك:</strong> عند تغيير جهازك أو حذف بيانات التطبيق ستحتاج لتسجيل الدخول مجدداً وإعادة تنزيل الكتب. بيانات حسابك ودوراتك وشهاداتك محفوظة بأمان على السحابة وستعود فور تسجيل الدخول.
+            لا يُسمح بنقل بيانات التطبيق عبر النسخ الاحتياطي السحابي لجوجل أو عبر كابلات استخراج البيانات عند تبديل الهاتف. هذا التدبير يمنع استخراج جلساتك وكتبك المحمية وسجلات مكتب المحامي الحساسة إلى أجهزة أخرى.<br>
+            <strong>الأثر عليك:</strong> عند تغيير جهازك أو حذف بيانات التطبيق ستحتاج لتسجيل الدخول مجدداً وإعادة تنزيل الكتب. بيانات حسابك، دوراتك، شهاداتك، وسجلات مكتب المحامي المزامَنة سحابياً محفوظة بأمان وستعود فور تسجيل الدخول.
           </div>
         </div>
       </section>
@@ -401,8 +487,8 @@
         <h2>7. كيف نحمي بياناتك</h2>
         <ul>
           <li><strong>التشفير في النقل:</strong> كل حركة بيانات بين التطبيق والخوادم تمر عبر قنوات HTTPS مشفرة بأحدث بروتوكولات TLS. يُحظر تماماً أي اتصال بنص صريح (Cleartext traffic disabled).</li>
-          <li><strong>الأمان على مستوى الصف (RLS):</strong> تطبق قاعدة بياناتنا سياسات أمان صارمة؛ لا يمكن لأي مستخدم الوصول لبيانات مستخدم آخر حتى لو حاول الاستعلام المباشر.</li>
-          <li><strong>حماية كلمات المرور:</strong> تُدار كلمات المرور باستخدام خوارزميات التشفير ذات الاتجاه الواحد (Bcrypt/Argon2) ولا يستطيع أي موظف أو مشرف معرفتها.</li>
+          <li><strong>الأمان على مستوى الصف (RLS):</strong> تطبق قاعدة بياناتنا سياسات أمان صارمة؛ لا يمكن لأي مستخدم الوصول لبيانات مستخدم آخر أو مكتب محاماة لا ينتمي إليه.</li>
+          <li><strong>حماية كلمات المرور ورمز PIN:</strong> تُدار كلمات المرور بخوارزميات تعمية أحادية الاتجاه، ويُحفظ رمز قفل التطبيق (PIN) بتجزئة SHA-256 مملّحة داخل التخزين الآمن بالجهاز.</li>
           <li><strong>سجل التدقيق الصارم:</strong> كل عملية إدارية تُسجل مع هوية المشرف ووقت الإجراء لمنع التعسف أو سوء الاستخدام.</li>
         </ul>
       </section>
@@ -419,24 +505,36 @@
             </thead>
             <tbody>
               <tr>
-                <td>بيانات الحساب والملف الشخصي</td>
+                <td>بيانات الحساب والملف الشخصي والاشتراكات ومحاولات بنك الأسئلة</td>
                 <td>طيلة استمرار الحساب، وتُحذف نهائياً بعد انقضاء فترة السماح (7 أيام من طلب الحذف).</td>
+              </tr>
+              <tr>
+                <td>جلسات المستشار القانوني الذكي وملفات R2 الخاصة بها</td>
+                <td>طيلة استمرار الحساب (بحد أقصى آخر 100 رسالة لكل جلسة)، وتُحذف عند حذف الجلسة أو الحساب.</td>
+              </tr>
+              <tr>
+                <td>بيانات مكتب المحامي (القضايا والجلسات)</td>
+                <td>طيلة نشاط المكتب واشتراك صاحبه، وتُحذف نهائياً عند حذف حساب مالك المكتب.</td>
               </tr>
               <tr>
                 <td>طلبات العون القضائي المنفذة</td>
                 <td>تبقى كأرشيف مهني للمحامي <strong>مجهّلة الهوية بالكامل</strong> بعد حذف حساب مقدمها.</td>
               </tr>
               <tr>
-                <td>رموز أجهزة الإشعارات</td>
-                <td>تُحذف فور طلب حذف الحساب أو عند تسجيل الخروج.</td>
+                <td>بصمات منع تكرار التجربة المجانية (<code>trial_claims</code>)</td>
+                <td>تُفصل عن حسابك عند الحذف وتبقى كبصمات تشفير SHA-256 مجهّلة تماماً دون بيانات شخصية لمنع إساءة الاستخدام.</td>
+              </tr>
+              <tr>
+                <td>الإشعارات ورموز الأجهزة (FCM)</td>
+                <td>تُحذف الإشعارات الأقدم من 90 يوماً تلقائياً، وتُبطل رموز الأجهزة فوراً عند تسجيل الخروج أو طلب حذف الحساب.</td>
               </tr>
               <tr>
                 <td>سجلات التدقيق الأمني</td>
                 <td>تبقى لأغراض الامتثال والمساءلة القانونية <strong>دون نسبتها للشخص المحذوف</strong>.</td>
               </tr>
               <tr>
-                <td>البيانات المحلية على الهاتف</td>
-                <td>حتى تقوم بحذفها من التطبيق أو إزالة تثبيت التطبيق.</td>
+                <td>البيانات المحلية (بما فيها آخر 10 تقارير فحص صور)</td>
+                <td>حتى تقوم بحذفها من داخل التطبيق أو إزالة تثبيت التطبيق.</td>
               </tr>
             </tbody>
           </table>
@@ -447,9 +545,9 @@
         <h2>9. حذف الحساب والبيانات (مطلب Google Play)</h2>
         <p>لك كامل الحق في حذف حسابك وبياناتك في أي وقت وبطريقة سهلة وميسرة، عبر مسارَين:</p>
         <p><strong>المسار الأول — من داخل التطبيق (فوري ومباشر):</strong> افتح <code>الإعدادات ← قسم إدارة الحساب ← حذف حسابي</code> ← اكتب كلمة "حذف" للتأكيد.</p>
-        <p><strong>المسار الثاني — من الويب (دون الحاجة لتثبيت التطبيق):</strong> عبر صفحتنا المخصصة: <a href="delete-account.html">صفحة طلب حذف الحساب والبيانات</a>.</p>
+        <p><strong>المسار الثاني — من الويب (دون الحاجة لتثبيت التطبيق):</strong> عبر صفحتنا المخصصة: <a href="delete-account.html">صفحة طلب حذف الحساب والبيانات</a> (بالبريد الإلكتروني والهاتف اختيارياً).</p>
         <h3>مهلة السماح (7 أيام)</h3>
-        <p>عند طلب الحذف، يدخل حسابك في فترة سماح مدتها <strong>7 أيام</strong>؛ يتوقف الحساب فوراً عن الظهور. إذا غيرت رأيك خلال السبعة أيام، يمكنك إلغاء الحذف بسهولة عبر تسجيل الدخول والضغط على زر "استعادة حسابي" داخل التطبيق، أو مراسلتنا على <a href="mailto:amralnbhany0@gmail.com">amralnbhany0@gmail.com</a>.</p>
+        <p>عند طلب الحذف، يدخل حسابك في فترة سماح مدتها <strong>7 أيام</strong>؛ يتوقف الحساب فوراً عن الظهور وتُحذف بياناتك الشخصية ومحادثات المستشار الذكي وسجلات المكتب والاشتراكات بعد انتهاء المهلة. إذا غيرت رأيك خلال السبعة أيام، يمكنك إلغاء الحذف عبر تسجيل الدخول والضغط على زر "استعادة حسابي" أو مراسلتنا على <a href="mailto:amralnbhany0@gmail.com">amralnbhany0@gmail.com</a>.</p>
       </section>
 
       <section id="contact-info">
@@ -491,14 +589,14 @@
       <h1 class="doc-title">Privacy Policy — Legal Awareness Platform</h1>
       
       <div class="doc-meta">
-        <span><strong>Version:</strong> 1.0</span>
-        <span><strong>Last Updated:</strong> September 6, 2026</span>
+        <span><strong>Version:</strong> 2.0</span>
+        <span><strong>Last Updated:</strong> December 5, 2026</span>
         <span><strong>Applies to:</strong> Legal Awareness Android Application & Related Services</span>
       </div>
 
       <section id="en-who-we-are">
         <h2>1. Who We Are & How to Contact Us</h2>
-        <p>The "Legal Awareness Platform" is a mobile application dedicated to promoting legal literacy and facilitating access to pro bono legal aid in Yemen through a digital law library, training courses, a verified lawyer directory, and a legal aid request system.</p>
+        <p>The "Legal Awareness Platform" is a comprehensive legal literacy and judicial aid mobile application for Yemen offering offline codified statutes, an encrypted digital library, training courses, an AI Legal Consultant, a Courts Directory & spatial jurisdiction tool, judicial precedents, legal calculators, image authenticity forensics, a question bank, judicial windows, a verified lawyer directory, and a Lawyer Office management workspace.</p>
         
         <div class="table-responsive">
           <table>
@@ -548,7 +646,7 @@
             <tbody>
               <tr>
                 <td>Is an account required to use the app?</td>
-                <td>Yes, for interactive features (library downloading, courses, legal aid requests, and reporting).</td>
+                <td>Yes, for interactive features (AI Consultant, Image Check, courses, legal aid requests, Lawyer Office, memberships, and abuse reporting).</td>
               </tr>
               <tr>
                 <td>Do we sell your personal data?</td>
@@ -560,7 +658,7 @@
               </tr>
               <tr>
                 <td>Do we collect your precise GPS location?</td>
-                <td><strong>No.</strong> We only collect the governorate/province that you voluntarily select for lawyer matching.</td>
+                <td><strong>No.</strong> We do not request GPS device tracking; governorate selection is optional, and GPS tags are stripped from saved image scan histories.</td>
               </tr>
               <tr>
                 <td>Can you delete your account and data?</td>
@@ -568,7 +666,7 @@
               </tr>
               <tr>
                 <td>Are there in-app payments?</td>
-                <td><strong>No.</strong> The application has no financial transactions, payment gateways, or in-app purchases.</td>
+                <td><strong>No.</strong> The application has zero financial transactions, checkout flows, or in-app purchases; advanced access uses a one-time free trial or pre-issued activation codes.</td>
               </tr>
             </tbody>
           </table>
@@ -605,9 +703,9 @@
                 <td>Securing your account — <strong>we never see or store plaintext passwords</strong>; handled cryptographically hashed by authentication systems.</td>
               </tr>
               <tr>
-                <td><strong>Phone Number</strong></td>
-                <td>Optional generally; requested for legal aid</td>
-                <td>Enabling the assigned attorney to contact you regarding your legal aid case.</td>
+                <td><strong>Phone Number & WhatsApp OTP</strong></td>
+                <td>Required or optional depending on sign-up path and legal aid</td>
+                <td>Account verification via WhatsApp 6-digit OTP (<code>auth_phone</code> stored separately from optional directory/contact <code>phone</code>), password reset, attorney contact in legal aid, and Lawyer Office team invitations.</td>
               </tr>
               <tr>
                 <td><strong>Avatar / Profile Picture</strong></td>
@@ -630,6 +728,31 @@
                 <td>Case summary, legal category, and case attachments sent to the reviewing attorney.</td>
               </tr>
               <tr>
+                <td><strong>AI Legal Consultant Queries</strong></td>
+                <td>Provided when chatting with AI Consultant</td>
+                <td>Legal questions sent for statutory retrieval (RAG) and informational summaries with cited articles.</td>
+              </tr>
+              <tr>
+                <td><strong>Images for Authenticity Check</strong></td>
+                <td>Optional upon user scan selection</td>
+                <td>User-chosen JPEG/PNG/WebP inspected locally for EXIF metadata; if cloud forensic detection is invoked, a compressed copy (max 5 MB) is transmitted on demand for AI/deepfake detection without permanent storage on our servers.</td>
+              </tr>
+              <tr>
+                <td><strong>Lawyer Office Records</strong></td>
+                <td>Subscribing attorneys & invited members</td>
+                <td>Cases, hearing schedules, client/opponent notes, and team role assignments — isolated via RLS and encrypted locally for offline work and sync.</td>
+              </tr>
+              <tr>
+                <td><strong>Question Bank & Public Shared Results</strong></td>
+                <td>Optional during quiz attempts</td>
+                <td>Quiz responses, scores, and optional public share links created solely upon explicit user sharing action.</td>
+              </tr>
+              <tr>
+                <td><strong>Activation Codes & Free Trial Enrollment</strong></td>
+                <td>Upon redeeming membership access</td>
+                <td>Pre-issued activation vouchers or one-time Free Trial eligibility validation.</td>
+              </tr>
+              <tr>
                 <td><strong>Reviews & Ratings</strong></td>
                 <td>Optional</td>
                 <td>Helping users evaluate attorney quality and service standards.</td>
@@ -650,11 +773,11 @@
 
         <div class="alert alert-warning">
           <div>
-            <strong>Important notice regarding legal attachments:</strong> Case documents may contain sensitive information. Please upload only documents strictly necessary for your consultation. Only the attorney assigned to your request will access these attachments.
+            <strong>Notice on Sensitive Legal Content:</strong> Case attachments and Lawyer Office entries may contain sensitive records; upload only strictly necessary material. Please avoid entering highly sensitive identifiers (such as national IDs or banking credentials) inside AI Legal Consultant prompts.
           </div>
         </div>
 
-        <h3>3.2 Automatically Collected Information</h3>
+        <h3>3.2 Automatically Collected & Processed Information</h3>
         <div class="table-responsive">
           <table>
             <thead>
@@ -668,22 +791,37 @@
               <tr>
                 <td><strong>Notification Token (FCM Token)</strong></td>
                 <td>Upon granting notification permission</td>
-                <td>Delivering timely push alerts to your device — a pseudonymous identifier not linked to your real identity.</td>
+                <td>Delivering push alerts and Lawyer Office hearing reminders to your device — a pseudonymous token not revealing real identity.</td>
               </tr>
               <tr>
-                <td><strong>Course Progress & Certificates</strong></td>
-                <td>During course viewing</td>
-                <td>Resuming video playback and issuing verifiable digital completion certificates.</td>
+                <td><strong>AI Quotas & Private Chat Transcripts</strong></td>
+                <td>During AI Consultant usage</td>
+                <td>Tracking daily usage counters (<code>ai_usage</code>) and storing private session transcripts on Cloudflare R2 (capped at the last 100 messages per session).</td>
               </tr>
               <tr>
-                <td><strong>Downloaded Books & Last Page Read</strong></td>
-                <td>During library use</td>
-                <td>Enabling offline reading and progress saving — <strong>stored locally on your device only</strong>.</td>
+                <td><strong>Trial Anti-Abuse Fingerprints</strong></td>
+                <td>Upon claiming a Free Trial</td>
+                <td>One-way salted SHA-256 cryptographic hashes of email, phone, and device identifier in <code>trial_claims</code> to enforce a single trial per real user/device without storing raw device IDs.</td>
               </tr>
               <tr>
-                <td><strong>Recent Search Terms</strong></td>
-                <td>During in-app search</td>
-                <td>Facilitating fast search history repeat — <strong>stored locally on your device only</strong>.</td>
+                <td><strong>Course Progress, Certificates & Question Bank</strong></td>
+                <td>During learning & quiz usage</td>
+                <td>Resuming video playback, grading quizzes, and issuing verifiable completion certificates.</td>
+              </tr>
+              <tr>
+                <td><strong>Offline Books, Laws, Courts & Precedents</strong></td>
+                <td>During browsing & downloads</td>
+                <td>Enabling offline reading and search (encrypted books, statutes, court directory, precedents) — <strong>stored on your device only</strong>.</td>
+              </tr>
+              <tr>
+                <td><strong>Local Image Forensic History (Last 10)</strong></td>
+                <td>After checking an image</td>
+                <td>Retaining up to 10 summary reports locally on device only, explicitly stripped of <strong>raw EXIF tags and GPS coordinates</strong>.</td>
+              </tr>
+              <tr>
+                <td><strong>App Lock Credentials (PIN / Biometric)</strong></td>
+                <td>When App Lock is enabled</td>
+                <td>Salted SHA-256 PIN hash stored in encrypted OS storage (<code>FlutterSecureStorage</code>) and local OS biometric check (<code>local_auth</code>); biometric data never leaves device hardware.</td>
               </tr>
               <tr>
                 <td><strong>Administrative Audit Log</strong></td>
@@ -696,15 +834,15 @@
 
         <p><strong>Crash Reports & Diagnostic Data:</strong> When an unhandled technical exception occurs, an automated crash report is sent to our error monitoring service (<strong>Sentry</strong>). This report contains technical diagnostics (error message, stack trace, app version, environment). Default personally identifiable information collection is <strong>strictly disabled</strong> (<code>sendDefaultPii = false</code>); your IP address, email, and identity are never bundled with crash logs.</p>
 
-        <h3>3.3 What We Never Collect</h3>
+        <h3>3.3 What We Never Collect & Android Permissions</h3>
         <ul>
-          <li><strong>Precise GPS Location:</strong> The app never requests or accesses real-time GPS location.</li>
+          <li><strong>Precise GPS Location:</strong> The app declares no GPS location tracking permission (<code>ACCESS_FINE_LOCATION</code>), and strips any GPS tags from locally saved image forensic summaries.</li>
           <li><strong>Contacts, SMS, Call History:</strong> Zero permissions requested or granted.</li>
-          <li><strong>Hidden Microphone or Camera:</strong> No stealth audio or background recording capabilities.</li>
-          <li><strong>Financial or Banking Card Data:</strong> The app does not include any in-app payment processing gateways or collect credit card information. All arrangements regarding advanced course enrollments or publication requests are coordinated through external official support channels (such as WhatsApp). We never request, process, or store financial credentials on our servers.</li>
-          <li><strong>Cross-App Advertising Identifiers:</strong> We do not track users across external apps or websites.</li>
+          <li><strong>Hidden Microphone or Camera:</strong> No microphone or stealth recording permissions exist; images are analyzed strictly upon manual user selection.</li>
+          <li><strong>Financial or Banking Card Data:</strong> The app includes zero in-app payment gateways, checkout flows, monetary pricing displays, or credit card collection. Membership activation uses only a one-time free trial or pre-issued activation codes.</li>
+          <li><strong>Cross-App Advertising Identifiers:</strong> We do not track users across external apps or websites or include any ad SDKs.</li>
         </ul>
-        <p>Android permissions are strictly limited to <strong>Notifications (<code>POST_NOTIFICATIONS</code>)</strong> and <strong>Internet (<code>INTERNET</code>)</strong>.</p>
+        <p>Android system permissions in <code>AndroidManifest.xml</code> are strictly limited to: <strong>Notifications (<code>POST_NOTIFICATIONS</code>)</strong>, <strong>Internet Access (<code>INTERNET</code>)</strong>, and <strong>Local Biometric Unlock (<code>USE_BIOMETRIC</code>)</strong> (exclusively for on-device App Lock verification).</p>
       </section>
 
       <section id="en-purposes">
@@ -720,9 +858,34 @@
             </thead>
             <tbody>
               <tr>
-                <td>Account creation & authentication</td>
-                <td>Email, password hash, or Google Sign-In profile</td>
-                <td>Contract performance / requested service</td>
+                <td>Account creation, authentication & OTP verification</td>
+                <td>Email, password hash, Google Sign-In, or WhatsApp verified phone</td>
+                <td>Contract performance & account security</td>
+              </tr>
+              <tr>
+                <td>AI Legal Consultant responses (RAG)</td>
+                <td>Question prompt, session context, retrieved law articles</td>
+                <td>Delivering informational AI answers upon your request</td>
+              </tr>
+              <tr>
+                <td>Cloud Image Authenticity Check (optional)</td>
+                <td>Compressed image (max 5 MB), without server media retention</td>
+                <td>Performing user-requested forensic indicator scan</td>
+              </tr>
+              <tr>
+                <td>Lawyer Office Workspace & session reminders</td>
+                <td>Cases, hearing schedules, team memberships, FCM token</td>
+                <td>Operating isolated attorney workspace for subscribers</td>
+              </tr>
+              <tr>
+                <td>Membership activation & free-trial anti-abuse</td>
+                <td>Activation codes & non-reversible SHA-256 hashes</td>
+                <td>Legitimate interest in preventing multi-account trial abuse</td>
+              </tr>
+              <tr>
+                <td>Question Bank grading & shareable links</td>
+                <td>Quiz answers and user-initiated public share tokens</td>
+                <td>Educational assessment & optional user sharing</td>
               </tr>
               <tr>
                 <td>Connecting legal aid requests to attorneys</td>
@@ -764,8 +927,9 @@
         <h3>5.1 Internal Platform Visibility</h3>
         <ul>
           <li><strong>You:</strong> Have full access to view, update, and manage your account details from your profile.</li>
+          <li><strong>Lawyer Office Team Members:</strong> If you invite colleagues into your office workspace (or accept an invitation), office cases and hearing schedules are shared within your office boundaries under strict Row Level Security (RLS).</li>
           <li><strong>Assigned Attorney:</strong> Can view your contact details, case description, and uploaded documents strictly to provide legal assistance.</li>
-          <li><strong>Other Users:</strong> Can only view public information: your public attorney profile (if registered as a lawyer) or submitted public reviews.</li>
+          <li><strong>Other Users & Shared Links:</strong> Can only view public information: your public attorney profile (if registered as a lawyer), public reviews, or a Question Bank result link only if you explicitly choose to share it.</li>
           <li><strong>Platform Administrators:</strong> Review reported content, deletion requests, and administrative disputes, with every action immutably logged in the audit trail.</li>
         </ul>
 
@@ -787,12 +951,32 @@
             <tbody>
               <tr>
                 <td><strong>Supabase</strong></td>
-                <td>Account data, PostgreSQL database, authentication</td>
-                <td>Backend database hosting and secure authentication</td>
+                <td>Account data, PostgreSQL database, authentication, Edge Functions</td>
+                <td>Backend database hosting, RLS isolation, and authentication</td>
+              </tr>
+              <tr>
+                <td><strong>Meta (WhatsApp Cloud API)</strong></td>
+                <td>Verified phone number and 6-digit OTP verification code</td>
+                <td>Delivering WhatsApp verification and password reset codes</td>
+              </tr>
+              <tr>
+                <td><strong>Resend</strong></td>
+                <td>Email address and 6-digit OTP verification code</td>
+                <td>Delivering secure transactional email verification codes</td>
+              </tr>
+              <tr>
+                <td><strong>AI Model Providers (OpenAI / Google Gemini / DeepSeek / Anthropic / OpenRouter / Groq / Mistral / You.com — per active gateway)</strong></td>
+                <td>User legal prompt, session context, and retrieved statute excerpts</td>
+                <td>Generating informational AI Legal Consultant responses</td>
+              </tr>
+              <tr>
+                <td><strong>Sightengine</strong></td>
+                <td>Compressed image (max 5 MB) strictly when cloud forensic check is requested</td>
+                <td>Detecting AI generation and deepfake manipulation probabilities without permanent media storage</td>
               </tr>
               <tr>
                 <td><strong>Google (Firebase Cloud Messaging)</strong></td>
-                <td>Device push token & notification title/body</td>
+                <td>Device push token & alert / hearing reminder text</td>
                 <td>Instant delivery of Android system notifications</td>
               </tr>
               <tr>
@@ -802,12 +986,12 @@
               </tr>
               <tr>
                 <td><strong>Cloudflare R2</strong></td>
-                <td>Encrypted book files & case attachments</td>
-                <td>High-speed, redundant object storage</td>
+                <td>Encrypted books, aid attachments, and private AI chat sessions (<code>legal-private-ai-sessions</code>)</td>
+                <td>High-speed, encrypted object storage</td>
               </tr>
               <tr>
                 <td><strong>Sentry</strong></td>
-                <td>Anonymized stack traces & technical errors</td>
+                <td>Anonymized stack traces & diagnostics (<code>sendDefaultPii = false</code>)</td>
                 <td>Application stability monitoring and crash triage</td>
               </tr>
             </tbody>
@@ -817,18 +1001,18 @@
 
       <section id="en-local-storage">
         <h2>6. On-Device Storage & Android Backup Disabled</h2>
-        <p>The application stores cached information on your physical device for offline access:</p>
+        <p>The application stores cached information on your physical device for offline access and privacy:</p>
         <ul>
           <li><strong>Downloaded Legal Books:</strong> Encrypted on local device storage, decrypted exclusively inside the protected viewer during active reading.</li>
-          <li><strong>Offline Data Cache:</strong> Cached listings of laws, courses, and legal posts in a local Drift SQLite database.</li>
-          <li><strong>Preferences & Consent State:</strong> Stored in local SharedPreferences.</li>
+          <li><strong>Offline Reference & Office Cache (Drift):</strong> Cached Yemeni laws, court directory listings, judicial precedents, courses, and encrypted local Lawyer Office records.</li>
+          <li><strong>App Lock & Scan History:</strong> Salted SHA-256 PIN hash in OS <code>FlutterSecureStorage</code>, local biometric lock state, last 10 GPS-stripped image forensic summaries, and consent state in <code>SharedPreferences</code>.</li>
         </ul>
 
         <div class="alert alert-important">
           <div>
             <strong>Cloud Backup Intentionally Disabled (<code>allowBackup = false</code>):</strong><br>
-            To safeguard your legal privacy and prevent extraction of encrypted books and session keys, the application forbids automated Android cloud backup and device-to-device cable extraction.<br>
-            <strong>What this means for you:</strong> When upgrading to a new phone or clearing app data, you will simply need to log in again and re-download books. Your account, certificates, and cloud records remain fully intact.
+            To safeguard your legal privacy and prevent extraction of encrypted books, session keys, and sensitive Lawyer Office case files, the application forbids automated Android cloud backup and device-to-device cable extraction.<br>
+            <strong>What this means for you:</strong> When upgrading to a new phone or clearing app data, you will need to log in again and re-download books. Your account, certificates, and cloud-synced Lawyer Office records remain safely preserved and restore upon sign-in.
           </div>
         </div>
       </section>
@@ -837,8 +1021,8 @@
         <h2>7. Technical Data Security Standards</h2>
         <ul>
           <li><strong>Encryption in Transit:</strong> 100% of communication is secured via HTTPS using TLS 1.3/1.2. Unencrypted cleartext traffic is strictly forbidden.</li>
-          <li><strong>Row Level Security (RLS):</strong> Granular database access policies ensure no user can read or alter another user's private records.</li>
-          <li><strong>Cryptographic Password Hashing:</strong> Passwords are protected using salted one-way hashing algorithms.</li>
+          <li><strong>Row Level Security (RLS):</strong> Granular database access policies ensure no user can access another user's private records or external Lawyer Office data.</li>
+          <li><strong>Password & PIN Cryptography:</strong> Account passwords use one-way hashing, and App Lock PINs are stored as salted SHA-256 hashes inside hardware-backed secure storage.</li>
           <li><strong>Tamper-Proof Audit Logging:</strong> Critical administrative operations are permanently logged with timestamps and operator IDs.</li>
         </ul>
       </section>
@@ -855,24 +1039,36 @@
             </thead>
             <tbody>
               <tr>
-                <td>User account & personal profile</td>
-                <td>Retained while account is active; permanently purged 7 days after deletion request.</td>
+                <td>User account, profile, subscriptions & Question Bank attempts</td>
+                <td>Retained while account is active; permanently purged after the 7-day deletion grace period.</td>
+              </tr>
+              <tr>
+                <td>AI Legal Consultant sessions & private R2 transcripts</td>
+                <td>Retained while account is active (max 100 recent messages per session); deleted upon session or account deletion.</td>
+              </tr>
+              <tr>
+                <td>Lawyer Office workspace records (cases & hearings)</td>
+                <td>Retained while office & owner subscription remain active; permanently removed upon owner account purge.</td>
               </tr>
               <tr>
                 <td>Completed legal aid requests</td>
                 <td>Preserved in <strong>fully anonymized form</strong> as attorney professional records.</td>
               </tr>
               <tr>
-                <td>FCM notification tokens</td>
-                <td>Deleted immediately upon account deletion or logout.</td>
+                <td>Trial anti-abuse hashes (<code>trial_claims</code>)</td>
+                <td>Unlinked from your user ID upon deletion; non-reversible SHA-256 hashes remain without PII to prevent repeat trial abuse.</td>
+              </tr>
+              <tr>
+                <td>Notifications & FCM device tokens</td>
+                <td>Notifications older than 90 days are automatically purged; FCM tokens are revoked immediately on logout or deletion.</td>
               </tr>
               <tr>
                 <td>Security audit logs</td>
                 <td>Retained for regulatory and legal compliance <strong>without association to deleted identities</strong>.</td>
               </tr>
               <tr>
-                <td>Local device storage</td>
-                <td>Until cleared in app settings or application uninstall.</td>
+                <td>Local device cache (including last 10 image reports)</td>
+                <td>Until cleared inside the app or application uninstall.</td>
               </tr>
             </tbody>
           </table>
@@ -882,10 +1078,10 @@
       <section id="en-account-deletion">
         <h2>9. Account & Data Deletion (Google Play Compliance)</h2>
         <p>You possess the absolute right to request deletion of your account and all associated personal records at any time through two accessible channels:</p>
-        <p><strong>Channel 1 — In-App (Instant):</strong> Open <code>Settings → Account Management → Delete Account</code> → type "حذف" or confirm.</p>
-        <p><strong>Channel 2 — Public Web Portal (No App Needed):</strong> Visit our dedicated <a href="delete-account.html">Account Deletion Request Page</a>.</p>
+        <p><strong>Channel 1 — In-App (Instant):</strong> Open <code>Settings → Account Management → Delete Account</code> → type "حذف" to confirm.</p>
+        <p><strong>Channel 2 — Public Web Portal (No App Needed):</strong> Visit our dedicated <a href="delete-account.html">Account Deletion Request Page</a> using your email (and optionally phone).</p>
         <h3>7-Day Grace Period & Recovery</h3>
-        <p>Upon submitting a deletion request, your account enters a <strong>7-day grace period</strong> during which it is deactivated and hidden. If you change your mind within 7 days, you can log in to cancel deletion or email <a href="mailto:amralnbhany0@gmail.com">amralnbhany0@gmail.com</a>. After 7 days, the purge is irrevocable.</p>
+        <p>Upon submitting a deletion request, your account enters a <strong>7-day grace period</strong> during which it is deactivated and hidden; after 7 days, your profile, AI chats, Lawyer Office records, and memberships are permanently purged. If you change your mind within 7 days, log in to cancel deletion or email <a href="mailto:amralnbhany0@gmail.com">amralnbhany0@gmail.com</a>.</p>
       </section>
 
       <section id="en-contact-info">

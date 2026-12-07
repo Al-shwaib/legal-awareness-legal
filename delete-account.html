@@ -160,17 +160,27 @@
             <tr>
               <td><strong>بيانات الحساب الأساسية</strong></td>
               <td><span style="color: var(--danger); font-weight: 700;">حذف نهائي</span></td>
-              <td>البريد الإلكتروني، كلمة المرور، الاسم الكامل، الصورة الرمزية، ورقم الهاتف.</td>
+              <td>البريد الإلكتروني، كلمة المرور، الاسم الكامل، الصورة الرمزية، رقم الهاتف الموثق (<code>auth_phone</code>)، والمفضلات السحابية.</td>
             </tr>
             <tr>
-              <td><strong>النشاط والشهادات</strong></td>
+              <td><strong>النشاط والشهادات وبنك الأسئلة</strong></td>
               <td><span style="color: var(--danger); font-weight: 700;">حذف نهائي</span></td>
-              <td>التسجيلات في الدورات، نسب التقدم، الشهادات الصادرة، والرسائل والمقترحات.</td>
+              <td>التسجيلات في الدورات، نسب التقدم، الشهادات الصادرة، محاولات ونتائج بنك الأسئلة وروابطها، ورسائل التواصل والمقترحات.</td>
+            </tr>
+            <tr>
+              <td><strong>محادثات المستشار الذكي والعضويات</strong></td>
+              <td><span style="color: var(--danger); font-weight: 700;">حذف نهائي</span></td>
+              <td>جلسات المستشار الذكي وسجل رسائلها المحفوظ على Cloudflare R2 وسجلات الاستهلاك اليومي، إضافةً إلى اشتراكات الباقات المرتبطة بالحساب.</td>
+            </tr>
+            <tr>
+              <td><strong>سجلات مكتب المحامي (إن وجد)</strong></td>
+              <td><span style="color: var(--danger); font-weight: 700;">حذف نهائي</span></td>
+              <td>بيانات المكتب المملوك للمستخدم المحذوف (القضايا، الجلسات، الملاحظات، وارتباطات أعضاء الفريق) تُحذف نهائياً من السحابة وتُزال صلاحيات الوصول.</td>
             </tr>
             <tr>
               <td><strong>الأجهزة والإشعارات</strong></td>
               <td><span style="color: var(--danger); font-weight: 700;">حذف نهائي</span></td>
-              <td>رموز FCM الخاصة بالجهاز تُبطل فوراً، وتُحذف كافة الإشعارات السابقة.</td>
+              <td>رموز FCM الخاصة بالجهاز تُبطل فوراً، وتُحذف كافة الإشعارات السابقة وتنبيهات الجلسات.</td>
             </tr>
             <tr>
               <td><strong>ملف المحامي (إن وجد)</strong></td>
@@ -181,6 +191,11 @@
               <td><strong>طلبات العون القضائي</strong></td>
               <td><span style="color: var(--info); font-weight: 700;">تجهيل الهوية</span></td>
               <td>تُفرغ المرفقات، ويُزال اسم ورقم صاحب الطلب ويُستبدل بـ «مستخدم محذوف» لحفظ الأرشيف المهني للمحامي.</td>
+            </tr>
+            <tr>
+              <td><strong>بصمات منع تكرار التجربة المجانية</strong></td>
+              <td><span style="color: var(--info); font-weight: 700;">فصل ومجهّلة (Hash)</span></td>
+              <td>يُزال ربط الحساب (<code>user_id = NULL</code>) وتبقى بصمة تشفير أحادية الاتجاه (SHA-256) غير قابلة للعكس ودون أي بيانات شخصية لمنع إساءة استخدام التجربة المجانية.</td>
             </tr>
             <tr>
               <td><strong>سجلات التدقيق الأمني</strong></td>
@@ -290,27 +305,42 @@
             <tr>
               <td><strong>Primary Account Data</strong></td>
               <td><span style="color: var(--danger); font-weight: 700;">Permanently Deleted</span></td>
-              <td>Email address, password hash, full name, avatar, and phone number.</td>
+              <td>Email address, password hash, full name, avatar, verified phone number (<code>auth_phone</code>), and cloud favorites.</td>
             </tr>
             <tr>
-              <td><strong>Learning & Certificates</strong></td>
+              <td><strong>Learning, Certificates & Question Bank</strong></td>
               <td><span style="color: var(--danger); font-weight: 700;">Permanently Deleted</span></td>
-              <td>Course enrollments, progress metrics, certificates, and feedback submissions.</td>
+              <td>Course enrollments, progress metrics, certificates, Question Bank quiz attempts & share links, and feedback messages.</td>
+            </tr>
+            <tr>
+              <td><strong>AI Consultant Chats & Subscriptions</strong></td>
+              <td><span style="color: var(--danger); font-weight: 700;">Permanently Deleted</span></td>
+              <td>AI chat sessions, R2-stored chat transcripts, daily quota usage counters, and membership records linked to your account.</td>
+            </tr>
+            <tr>
+              <td><strong>Lawyer Office Workspace (if applicable)</strong></td>
+              <td><span style="color: var(--danger); font-weight: 700;">Permanently Deleted</span></td>
+              <td>Offices owned by the deleted user (cases, hearing schedules, notes, and team memberships) are permanently removed from cloud storage.</td>
             </tr>
             <tr>
               <td><strong>Devices & Notifications</strong></td>
               <td><span style="color: var(--danger); font-weight: 700;">Permanently Deleted</span></td>
-              <td>FCM notification tokens are revoked immediately, and notification logs are cleared.</td>
+              <td>FCM notification tokens are revoked immediately, and notification & hearing-reminder logs are cleared.</td>
             </tr>
             <tr>
               <td><strong>Lawyer Profile (if attorney)</strong></td>
               <td><span style="color: var(--accent); font-weight: 700;">Delisted & Anonymized</span></td>
-              <td>Permanently delisted from public directory; bio, license, and office records removed.</td>
+              <td>Permanently delisted from public directory; bio, license, and personal attributes removed.</td>
             </tr>
             <tr>
               <td><strong>Legal Aid Requests</strong></td>
               <td><span style="color: var(--info); font-weight: 700;">Anonymized</span></td>
               <td>Attachments cleared; client name & phone replaced with "Deleted User" to maintain lawyer professional case archives.</td>
+            </tr>
+            <tr>
+              <td><strong>Trial Anti-Abuse Fingerprints</strong></td>
+              <td><span style="color: var(--info); font-weight: 700;">Unlinked & Hashed</span></td>
+              <td>Account link (<code>user_id</code>) is removed; non-reversible SHA-256 hashes remain without PII strictly to prevent repeat free-trial abuse.</td>
             </tr>
             <tr>
               <td><strong>Security Audit Logs</strong></td>
