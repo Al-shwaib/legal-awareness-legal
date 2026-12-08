@@ -112,7 +112,7 @@
             <tbody>
               <tr>
                 <td>هل يلزم حساب لاستخدام التطبيق؟</td>
-                <td>نعم للميزات التفاعلية (المستشار الذكي، كشف الصور، الدورات، طلبات العون، إدارة مكتب المحامي، الاشتراكات، والبلاغات).</td>
+                <td>نعم للميزات التفاعلية (المستشار الذكي، كشف الصور، الدورات، طلبات العون، إدارة مكتب المحامي، العضويات، والبلاغات).</td>
               </tr>
               <tr>
                 <td>هل نبيع بياناتك؟</td>
@@ -132,7 +132,7 @@
               </tr>
               <tr>
                 <td>هل توجد مدفوعات داخل التطبيق؟</td>
-                <td><strong>لا توجد أي مدفوعات إلكترونية أو شراء داخل التطبيق.</strong> التفعيل يتم عبر تجربة مجانية لمرة واحدة أو أكواد تفعيل مسبقة الإصدار.</td>
+                <td><strong>لا توجد أي معاملات مالية أو تحصيل إلكتروني داخل التطبيق.</strong> التفعيل يتم عبر فترة تجريبية لمرة واحدة أو أكواد تفعيل مسبقة الإصدار.</td>
               </tr>
             </tbody>
           </table>
@@ -205,7 +205,7 @@
               </tr>
               <tr>
                 <td><strong>بيانات إدارة مكتب المحامي</strong></td>
-                <td>للمحامين المشتركين عند استخدام المكتب</td>
+                <td>للمحامين الأعضاء عند استخدام المكتب</td>
                 <td>ملفات القضايا، أسماء الخصوم/الموكلين، تواريخ الجلسات، الملاحظات، وأدوار فريق المكتب — تُحفظ معزولة ضمن صلاحيات المكتب ومشفرة محلياً للعمل أوفلاين والمزامنة.</td>
               </tr>
               <tr>
@@ -214,9 +214,9 @@
                 <td>إجاباتك ومحاولات الاختبار ودرجاتك، وإنشاء رابط مشاركة عام لنتيجتك فقط عند اختيارك صراحةً مشاركة النتيجة.</td>
               </tr>
               <tr>
-                <td><strong>أكواد التفعيل وطلب التجربة المجانية</strong></td>
-                <td>عند تفعيل باقة عضوية</td>
-                <td>إدخال كود التفعيل الصادر مسبقاً أو تفعيل التجربة المجانية لمرة واحدة لفتح مزايا الباقة المتقدمة.</td>
+                <td><strong>أكواد التفعيل وطلب الفترة التجريبية</strong></td>
+                <td>عند تفعيل مستوى عضوية</td>
+                <td>إدخال كود التفعيل الصادر مسبقاً أو تفعيل الفترة التجريبية لمرة واحدة لفتح مزايا العضوية المتقدمة.</td>
               </tr>
               <tr>
                 <td><strong>التقييمات والمراجعات</strong></td>
@@ -265,9 +265,9 @@
                 <td>حساب الحصة اليومية (<code>ai_usage</code>) وحفظ سجل جلساتك الخاصة على Cloudflare R2 (بحد أقصى آخر 100 رسالة لكل جلسة) للرجوع إليها لاحقاً.</td>
               </tr>
               <tr>
-                <td><strong>بصمات منع تكرار التجربة المجانية</strong></td>
-                <td>عند طلب التجربة المجانية</td>
-                <td>توليد بصمات تشفير أحادية الاتجاه (SHA-256) للبريد والهاتف ومعرّف الجهاز داخل جدول <code>trial_claims</code> لضمان تجربة مجانية واحدة ومنع التحايل عبر حسابات متعددة.</td>
+                <td><strong>بصمات منع تكرار الفترة التجريبية</strong></td>
+                <td>عند طلب الفترة التجريبية</td>
+                <td>توليد بصمات تشفير أحادية الاتجاه (SHA-256) للبريد والهاتف ومعرّف الجهاز داخل جدول <code>trial_claims</code> لضمان فترة تجريبية واحدة ومنع التحايل عبر حسابات متعددة.</td>
               </tr>
               <tr>
                 <td><strong>تقدّم التعلّم والشهادات وبنك الأسئلة</strong></td>
@@ -305,7 +305,7 @@
           <li><strong>الموقع الجغرافي الدقيق (GPS):</strong> لا يطلب التطبيق أي إذن لتحديد الموقع الجغرافي الدقيق لجهازك (<code>ACCESS_FINE_LOCATION</code>)، كما يحذف أي إحداثيات GPS من سجل تقارير فحص الصور المحفوظة محلياً.</li>
           <li><strong>جهات الاتصال، الرسائل النصية، سجل المكالمات:</strong> لا يطلب التطبيق ولا يملك أذونات للوصول إليها.</li>
           <li><strong>الكاميرا أو الميكروفون بالخفاء:</strong> لا توجد أذونات للميكروفون أو تسجيل الصوت، ويقتصر اختيار الصور على ما تحدده أنت يدوياً لفحص الأصالة أو الملف الشخصي.</li>
-          <li><strong>بيانات الدفع أو البطاقات البنكية:</strong> لا يشتمل التطبيق على أي بوابات دفع إلكتروني أو عمليات شراء داخل التطبيق أو أسعار مالية أو معالجة بطاقات ائتمانية. التفعيل داخل التطبيق يقتصر على التجربة المجانية لمرة واحدة أو إدخال أكواد تفعيل مسبقة الإصدار.</li>
+          <li><strong>بيانات البطاقات البنكية أو المعاملات المالية:</strong> لا يشتمل التطبيق على أي بوابات معاملات مالية إلكترونية أو أسعار أو معالجة بطاقات ائتمانية. التفعيل داخل التطبيق يقتصر على الفترة التجريبية لمرة واحدة أو إدخال أكواد تفعيل مسبقة الإصدار.</li>
           <li><strong>مُعرّفات إعلانية أو تتبّع عبر تطبيقات أخرى:</strong> لا توجد أي شبكات إعلانية أو أدوات تتبّع إعلاني في التطبيق.</li>
         </ul>
         <p>الأذونات المصرح بها في ملف نظام أندرويد (<code>AndroidManifest.xml</code>) محصورة في: <strong>الإشعارات (<code>POST_NOTIFICATIONS</code>)</strong>، و<strong>الوصول للإنترنت (<code>INTERNET</code>)</strong>، و<strong>التحقق الحيوي المحلي لقفل التطبيق (<code>USE_BIOMETRIC</code>)</strong> (حيث تعالج البصمة/الوجه داخل عتاد النظام الآمن محلياً فقط).</p>
@@ -341,10 +341,10 @@
               <tr>
                 <td>إدارة مكتب المحامي وتذكيرات الجلسات</td>
                 <td>بيانات القضايا، الجلسات، أعضاء الفريق، ورمز FCM</td>
-                <td>تقديم خدمة مساحة العمل المعزولة للمشتركين</td>
+                <td>تقديم خدمة مساحة العمل المعزولة للأعضاء</td>
               </tr>
               <tr>
-                <td>تفعيل العضويات ومنع تكرار التجربة المجانية</td>
+                <td>تفعيل العضويات ومنع تكرار الفترة التجريبية</td>
                 <td>أكواد التفعيل وبصمات SHA-256 غير القابلة للعكس</td>
                 <td>المصلحة المشروعة لمنع التحايل وإدارة الصلاحيات</td>
               </tr>
@@ -443,7 +443,7 @@
               <tr>
                 <td><strong>Google (Firebase Cloud Messaging)</strong></td>
                 <td>رمز الجهاز ونص التنبيه أو تذكير جلسة المكتب</td>
-                <td>تسليم إشعارات الدفع الفورية لأجهزة أندرويد</td>
+                <td>تسليم الإشعارات الفورية لأجهزة أندرويد</td>
               </tr>
               <tr>
                 <td><strong>Google Sign-In</strong></td>
@@ -470,7 +470,7 @@
         <p>يحفظ التطبيق جزءاً من البيانات محلياً على جهازك لتوفير تجربة سريعة وقراءة أوفلاين:</p>
         <ul>
           <li><strong>الكتب المحمَّلة:</strong> تُخزَّن مشفّرة (مُعمّاة) داخل المساحة الخاصة بالتطبيق، وتُفك شفرتها أثناء العرض فقط داخل قارئ التطبيق الآمن.</li>
-          <li><strong>البيانات المرجعية ومكتب المحامي دون اتصال (Drift):</strong> نصوص القوانين، دليل المحاكم، السوابق القضائية، فهرس الكتب والدورات والمنشورات، وسجلات مكتب المحامي (مشفرة محلياً للمحامين المشتركين).</li>
+          <li><strong>البيانات المرجعية ومكتب المحامي دون اتصال (Drift):</strong> نصوص القوانين، دليل المحاكم، السوابق القضائية، فهرس الكتب والدورات والمنشورات، وسجلات مكتب المحامي (مشفرة محلياً للمحامين الأعضاء).</li>
           <li><strong>مستندات قفل التطبيق وسجل الفحص:</strong> تجزئة رمز PIN المملّحة في <code>FlutterSecureStorage</code>، وتفضيلات القفل بالبصمة، وآخر 10 ملخصات فحص صور (منزوعة الإحداثيات)، وحالة الموافقة في <code>SharedPreferences</code>.</li>
         </ul>
 
@@ -505,7 +505,7 @@
             </thead>
             <tbody>
               <tr>
-                <td>بيانات الحساب والملف الشخصي والاشتراكات ومحاولات بنك الأسئلة</td>
+                <td>بيانات الحساب والملف الشخصي والعضويات ومحاولات بنك الأسئلة</td>
                 <td>طيلة استمرار الحساب، وتُحذف نهائياً بعد انقضاء فترة السماح (7 أيام من طلب الحذف).</td>
               </tr>
               <tr>
@@ -514,14 +514,14 @@
               </tr>
               <tr>
                 <td>بيانات مكتب المحامي (القضايا والجلسات)</td>
-                <td>طيلة نشاط المكتب واشتراك صاحبه، وتُحذف نهائياً عند حذف حساب مالك المكتب.</td>
+                <td>طيلة نشاط المكتب وعضوية مالكه، وتُحذف نهائياً عند حذف حساب مالك المكتب.</td>
               </tr>
               <tr>
                 <td>طلبات العون القضائي المنفذة</td>
                 <td>تبقى كأرشيف مهني للمحامي <strong>مجهّلة الهوية بالكامل</strong> بعد حذف حساب مقدمها.</td>
               </tr>
               <tr>
-                <td>بصمات منع تكرار التجربة المجانية (<code>trial_claims</code>)</td>
+                <td>بصمات منع تكرار الفترة التجريبية (<code>trial_claims</code>)</td>
                 <td>تُفصل عن حسابك عند الحذف وتبقى كبصمات تشفير SHA-256 مجهّلة تماماً دون بيانات شخصية لمنع إساءة الاستخدام.</td>
               </tr>
               <tr>
@@ -547,7 +547,7 @@
         <p><strong>المسار الأول — من داخل التطبيق (فوري ومباشر):</strong> افتح <code>الإعدادات ← قسم إدارة الحساب ← حذف حسابي</code> ← اكتب كلمة "حذف" للتأكيد.</p>
         <p><strong>المسار الثاني — من الويب (دون الحاجة لتثبيت التطبيق):</strong> عبر صفحتنا المخصصة: <a href="delete-account.html">صفحة طلب حذف الحساب والبيانات</a> (بالبريد الإلكتروني والهاتف اختيارياً).</p>
         <h3>مهلة السماح (7 أيام)</h3>
-        <p>عند طلب الحذف، يدخل حسابك في فترة سماح مدتها <strong>7 أيام</strong>؛ يتوقف الحساب فوراً عن الظهور وتُحذف بياناتك الشخصية ومحادثات المستشار الذكي وسجلات المكتب والاشتراكات بعد انتهاء المهلة. إذا غيرت رأيك خلال السبعة أيام، يمكنك إلغاء الحذف عبر تسجيل الدخول والضغط على زر "استعادة حسابي" أو مراسلتنا على <a href="mailto:amralnbhany0@gmail.com">amralnbhany0@gmail.com</a>.</p>
+        <p>عند طلب الحذف، يدخل حسابك في فترة سماح مدتها <strong>7 أيام</strong>؛ يتوقف الحساب فوراً عن الظهور وتُحذف بياناتك الشخصية ومحادثات المستشار الذكي وسجلات المكتب والعضويات بعد انتهاء المهلة. إذا غيرت رأيك خلال السبعة أيام، يمكنك إلغاء الحذف عبر تسجيل الدخول والضغط على زر "استعادة حسابي" أو مراسلتنا على <a href="mailto:amralnbhany0@gmail.com">amralnbhany0@gmail.com</a>.</p>
       </section>
 
       <section id="contact-info">
@@ -666,7 +666,7 @@
               </tr>
               <tr>
                 <td>Are there in-app payments?</td>
-                <td><strong>No.</strong> The application has zero financial transactions, checkout flows, or in-app purchases; advanced access uses a one-time free trial or pre-issued activation codes.</td>
+                <td><strong>No.</strong> The application has zero financial transactions, checkout flows, or in-app purchases; advanced access uses a one-time welcome trial period or pre-issued activation codes.</td>
               </tr>
             </tbody>
           </table>
@@ -739,7 +739,7 @@
               </tr>
               <tr>
                 <td><strong>Lawyer Office Records</strong></td>
-                <td>Subscribing attorneys & invited members</td>
+                <td>Active attorney members &amp; invited members</td>
                 <td>Cases, hearing schedules, client/opponent notes, and team role assignments — isolated via RLS and encrypted locally for offline work and sync.</td>
               </tr>
               <tr>
@@ -748,9 +748,9 @@
                 <td>Quiz responses, scores, and optional public share links created solely upon explicit user sharing action.</td>
               </tr>
               <tr>
-                <td><strong>Activation Codes & Free Trial Enrollment</strong></td>
+                <td><strong>Activation Codes &amp; Welcome Trial Enrollment</strong></td>
                 <td>Upon redeeming membership access</td>
-                <td>Pre-issued activation vouchers or one-time Free Trial eligibility validation.</td>
+                <td>Pre-issued activation codes or one-time welcome trial eligibility validation.</td>
               </tr>
               <tr>
                 <td><strong>Reviews & Ratings</strong></td>
@@ -800,7 +800,7 @@
               </tr>
               <tr>
                 <td><strong>Trial Anti-Abuse Fingerprints</strong></td>
-                <td>Upon claiming a Free Trial</td>
+                <td>Upon claiming a Trial Period</td>
                 <td>One-way salted SHA-256 cryptographic hashes of email, phone, and device identifier in <code>trial_claims</code> to enforce a single trial per real user/device without storing raw device IDs.</td>
               </tr>
               <tr>
@@ -839,7 +839,7 @@
           <li><strong>Precise GPS Location:</strong> The app declares no GPS location tracking permission (<code>ACCESS_FINE_LOCATION</code>), and strips any GPS tags from locally saved image forensic summaries.</li>
           <li><strong>Contacts, SMS, Call History:</strong> Zero permissions requested or granted.</li>
           <li><strong>Hidden Microphone or Camera:</strong> No microphone or stealth recording permissions exist; images are analyzed strictly upon manual user selection.</li>
-          <li><strong>Financial or Banking Card Data:</strong> The app includes zero in-app payment gateways, checkout flows, monetary pricing displays, or credit card collection. Membership activation uses only a one-time free trial or pre-issued activation codes.</li>
+          <li><strong>Financial or Banking Card Data:</strong> The app includes zero in-app payment gateways, checkout flows, monetary pricing displays, or credit card collection. Membership activation uses only a one-time welcome trial period or pre-issued activation codes.</li>
           <li><strong>Cross-App Advertising Identifiers:</strong> We do not track users across external apps or websites or include any ad SDKs.</li>
         </ul>
         <p>Android system permissions in <code>AndroidManifest.xml</code> are strictly limited to: <strong>Notifications (<code>POST_NOTIFICATIONS</code>)</strong>, <strong>Internet Access (<code>INTERNET</code>)</strong>, and <strong>Local Biometric Unlock (<code>USE_BIOMETRIC</code>)</strong> (exclusively for on-device App Lock verification).</p>
@@ -875,10 +875,10 @@
               <tr>
                 <td>Lawyer Office Workspace & session reminders</td>
                 <td>Cases, hearing schedules, team memberships, FCM token</td>
-                <td>Operating isolated attorney workspace for subscribers</td>
+                <td>Operating isolated attorney workspace for active members</td>
               </tr>
               <tr>
-                <td>Membership activation & free-trial anti-abuse</td>
+                <td>Membership activation &amp; trial-period anti-abuse</td>
                 <td>Activation codes & non-reversible SHA-256 hashes</td>
                 <td>Legitimate interest in preventing multi-account trial abuse</td>
               </tr>
@@ -1039,7 +1039,7 @@
             </thead>
             <tbody>
               <tr>
-                <td>User account, profile, subscriptions & Question Bank attempts</td>
+                <td>User account, profile, memberships &amp; Question Bank attempts</td>
                 <td>Retained while account is active; permanently purged after the 7-day deletion grace period.</td>
               </tr>
               <tr>
@@ -1048,7 +1048,7 @@
               </tr>
               <tr>
                 <td>Lawyer Office workspace records (cases & hearings)</td>
-                <td>Retained while office & owner subscription remain active; permanently removed upon owner account purge.</td>
+                <td>Retained while office &amp; owner membership remain active; permanently removed upon owner account purge.</td>
               </tr>
               <tr>
                 <td>Completed legal aid requests</td>
